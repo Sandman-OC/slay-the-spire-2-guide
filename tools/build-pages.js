@@ -160,7 +160,7 @@ ${crumb}<h1>${esc(h1)}</h1>
 <p class="ver ui">${VERSION}</p>
 ${body}
 <nav class="next ui" aria-label="Next and previous pages">${prev ? `<a href="${prev.slug}.html">&#8592; ${prev.title}</a>` : '<span></span>'}${next ? `<a href="${next.slug}.html">${next.title} &#8594;</a>` : '<span></span>'}</nav>
-<p class="foot ui">Unofficial fan guide. Slay the Spire 2 and its art belong to Mega Crit. Card text from slaythespire.wiki.gg under CC BY-SA 4.0. See <a href="sources.html">Sources and credits</a>.</p>
+<p class="foot ui">Unofficial fan guide. Slay the Spire 2 and its art belong to Mega Crit. Card text and pictures from slaythespire.wiki.gg; text under CC BY-SA 4.0. See <a href="sources.html">Sources and credits</a>.</p>
 </div>
 </main>
 <script src="assets/cards-data.js"></script>

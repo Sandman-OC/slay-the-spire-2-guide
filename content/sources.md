@@ -5,7 +5,7 @@ This is an unofficial fan guide to Slay the Spire 2. It is not made or endorsed 
 ## Credits
 
 - **Mega Crit** made Slay the Spire 2. The game, its card, relic and potion art, and its names belong to Mega Crit. Buy the game on its Steam store page: https://store.steampowered.com/app/2868840/
-- **The Slay the Spire Wiki editors** (slaythespire.wiki.gg) wrote the card, relic and potion text used in the pop-ups. That text is used under the Creative Commons Attribution-ShareAlike 4.0 licence (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/ . Card pictures load from the wiki as you read. This guide does not store copies of them.
+- **The Slay the Spire Wiki editors** (slaythespire.wiki.gg) wrote the card, relic and potion text used in the pop-ups. That text is used under the Creative Commons Attribution-ShareAlike 4.0 licence (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/ . The card, relic and potion pictures in the pop-ups are copied from the wiki and shrunk for phones. They are Mega Crit's art, and the wiki's licence does not cover them.
 - **Run-data sites**: sts2.untapped.gg, SenseOS (MadeByKeo), and the NOTE win-rate ranking by カツヲキルユー.
 - **Players whose advice this guide follows**: Baalorlord, Jorbs and vmService (tier lists and articles on sts2.untapped.gg), Japanese Export (Mobalytics Ironclad guide), the AFK Journal staff and GamesRadar+.
 
@@ -32,6 +32,7 @@ Every source used to write this guide, with its date. All web sources were read 
 | Cargo tables: Cards (726 rows), Relics (315), Potions (67), Enemies (106), Encounters (62), Patches | Downloaded 20 Dec 2026 | Checking every named card, relic, potion and enemy, and their numbers |
 | Main-against-beta comparison of card (635) and relic (306) pages, built from the last revisions before 12 Nov 2026 | Built 20 Dec 2026 | Main-branch text where the wiki now shows beta text |
 | Lua data modules: Bosses and Elites, Act enemy modules, Events, Powers, Potions, Relics | Last edited 27 Aug 2026 | Enemy HP, moves and powers. Where MU3 changed a value, the MU3 number is used |
+| Card, relic and potion pictures (1,575 files) | Copied 20 Dec 2026 | The pictures in the pop-ups |
 | Lua modules: Ascension (19 Nov 2026), Enchantments (14 Aug 2026), Afflictions (22 May 2026) | As dated | Ascension levels, enchantment and affliction text |
 
 ## Run data

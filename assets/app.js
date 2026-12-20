@@ -1,7 +1,7 @@
 /* Slay the Spire 2 guide: contents drawer, theme and text size, and card, relic and potion pop-ups. */
 (function () {
   'use strict';
-  var WIKI = 'https://slaythespire.wiki.gg/images/';
+  var IMG = 'assets/img/'; // phone-sized copies of the wiki's pictures (tools/fetch-images.js)
   var root = document.documentElement;
   var body = document.body;
   var SIZES = ['s', 'm', 'l'];
@@ -116,8 +116,7 @@
   }
 
   /* ---------- pictures, with a drawn fallback ---------- */
-  function fileUrl(f) { return WIKI + encodeURIComponent(f); }
-  function thumbUrl(f) { var e = encodeURIComponent(f); return WIKI + 'thumb/' + e + '/300px-' + e; }
+  function fileUrl(f) { return IMG + encodeURIComponent(f.replace(/\.png$/, '.webp')); }
   function drawn(kind, key, up) {
     var d = lookup(kind, key) || {};
     var box = document.createElement('div');
@@ -148,12 +147,10 @@
     img.alt = key.replace(/ \(.*\)$/, '') + (up ? '+' : '') + (kind === 'card' ? ' card' : kind === 'relic' ? ' relic' : ' potion') + (d.x ? ': ' + d.x.replace(/\n/g, ' ') : '');
     img.decoding = 'async';
     if (kind !== 'card') img.className = 'item';
-    var tried = false;
     img.onerror = function () {
-      if (thumb && !tried) { tried = true; img.src = fileUrl(file); return; }
       if (img.parentNode) img.parentNode.replaceChild(drawn(kind, key, up), img);
     };
-    img.src = thumb && kind === 'card' ? thumbUrl(file) : fileUrl(file);
+    img.src = fileUrl(file);
     box.appendChild(img);
     if (kind !== 'card') {
       var cap = document.createElement('div'); cap.className = thumb ? 'drawn' : 'ov-text';
