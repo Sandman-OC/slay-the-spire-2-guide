@@ -1,7 +1,8 @@
 ## At a glance
 
 - Osty soaks attacks only; Doom kills at the end of the enemy's turn.
-- Remove Strikes; keep Defends; upgrade Bodyguard, then Delay.
+- Remove 2 to 4 cards: curses, then Strikes; keep Defends, Bodyguard and Unleash.
+- Upgrade Bodyguard, then Delay.
 - Always take: Demesne, Enfeebling Touch, Neurosurge, Delay, Defy, Deathbringer, Putrefy.
 - Doom plan: Countdown or Neurosurge plus Sleight of Flesh, Death's Door or Shroud.
 - Energy plan: Demesne, Friendship, Borrowed Time into Eradicate or Reanimate.
@@ -207,11 +208,34 @@ Baalorlord upgraded at 242 rest sites and rested at 68 across 40 A10 runs, so he
 
 ### Removals
 
-1. **Strikes first.** Baalorlord removed 73 Strikes and 13 Defends across 40 A10 runs.
-2. **Curses that can be removed:** Guilty, Debt, Decay, Doubt and similar. Ascender's Bane is Eternal; it is also Ethereal, so Pagestorm draws a card off it.
-4. Keep Bodyguard and Unleash in most decks.
+**The answer: yes, remove cards, mostly Strikes.** Remove 2 to 4 cards in a run: removable curses first, then Strikes. Keep your Defends, Bodyguard and Unleash.
+
+| Order | Card | When |
+|---|---|---|
+| 1 | Removable curses: Guilty, Debt, Decay, Doubt, Injury, Regret, Clumsy | At the next shop, event or relic that removes a card |
+| 2 | Strike | From your first shop; Osty's attacks replace them |
+| 3 | Defend, rarely | Only in a Summon deck where Osty and Block cards already cover every hit. Keep them with Fasten or Nimble |
+| Keep | Bodyguard and Unleash | Archaic Tooth turns Unleash into Protector in a Summon deck |
+| Cannot | Ascender's Bane (A5+), Greed, Bad Luck, Folly | Eternal: no shop or relic removes them. Ascender's Bane is also Ethereal, so Pagestorm draws a card off it |
 
 Removal sources besides the shop: Precarious Shears (remove 2, lose 16 HP), Precise Scissors, Empty Cage, Preserved Fog, Pael's Tooth, Biiig Hug, and Forbidden Grimoire from Darv's Dusty Tome.
+
+**When to remove**
+- **Shops.** A removal is the Necrobinder's first buy at every shop (see section 8). Removal costs 75 Gold, then 25 more each time; from A6, 100, then 50 more.
+- **Neow.** Precarious Shears is worth its 16 HP here: remove 2 Strikes.
+
+**When to skip it**
+- **A key card you cannot afford alongside it.** At A6+ the second removal costs 150 Gold and the third 200. Buy Sleight of Flesh, Countdown, Defy or Friendship first when you cannot afford both.
+- **Nutritious Soup.** It makes Strikes Eternal, so this guide skips it.
+
+**How this differs from the first game**
+- **The Necrobinder is new.** The first game has no Necrobinder, so there is no old habit to unlearn.
+- **What changed for every character.** Removal starts at 75 Gold and rises 25 each time, as in the first game, but A6 here raises it to 100, then 50 more. Ascender's Bane arrives at A5 instead of A10. Archaic Tooth upgrades a starter card, which is one reason Unleash stays.
+
++++ Why this answer: sources disagree on Defends
+- **What disagrees.** The sts2guides.com removal guide (v0.106.1) says to remove Strikes in a Doom deck but Defends in a Summon deck.
+- **Why this guide says Strikes in both.** Baalorlord removed 73 Strikes and only 13 Defends across 40 A10 Necrobinder runs. metabot.gg's deck-thinning guide also cuts Defends "last and only when your survivability is already covered".
++++
 
 ## Relics and Ancients
 
@@ -354,7 +378,7 @@ Dusty Tome adds Forbidden Grimoire, already upgraded (cost 1). Take Dusty Tome w
 - **Elites.** In his 24 A10 wins Baalorlord fought on average 2.6 elites in Act 1, 2.3 in Act 2 and 1.7 in Act 3. **Rule:** plan two Act 1 elites once you have Bone Shards, Deathbringer or an upgraded Bodyguard plus Unleash; plan a third only above 60% HP.
 - **Rest or upgrade.** Upgrade unless the next fight could kill you; Baalorlord upgraded at three of four rest sites.
 - **Shop priorities.**
-  1. Remove a Strike. Removal costs 75 gold, +25 per earlier removal; from A6 it starts at 100 and rises by 50.
+  1. A removal: a curse if you have one, otherwise a Strike. Removal costs 75 gold, +25 per earlier removal; from A6 it starts at 100 and rises by 50.
   2. Sleight of Flesh, Friendship, Countdown, Defy and Shroud are the class cards Baalorlord bought most.
   3. Colorless: Shockwave, Equilibrium, Dark Shackles.
   4. Relics: Undying Sigil for a Doom deck.

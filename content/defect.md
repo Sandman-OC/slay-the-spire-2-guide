@@ -4,7 +4,7 @@
 - Act 1: front-loaded damage first (Ball Lightning, Cold Snap, Beam Cell, Refract), then one Block card.
 - Dualcast a Lightning instead of playing a Strike early.
 - Hologram in every deck; All for One once you have 4+ good 0-cost cards (keep under 10).
-- Remove Strikes; keep Defends; Ascender's Bane stays.
+- Remove 2 to 4 cards: curses, then Strikes; keep most Defends, Zap and Dualcast.
 - Neow: Neow's Torment, Stone Humidifier or Booming Conch. Pael: Pael's Blood. Tanx: Crossbow, Iron Club or Sai. Darv: Runic Pyramid.
 - Skip Rainbow, Multi-Cast, Consuming Shadow, Chaos, Sweeping Beam and Scavenge.
 - Queen and Aeonglass: fewer, bigger cards per turn. Test Subject phase 1: few Skills.
@@ -339,19 +339,34 @@ Experts mostly agree that these cards are weak
 
 ### Removal order
 
-1. **Strikes first.**
-   - Baalorlord rates Strike F: "Defect's worst card. Get rid of these as soon as you can."
-   - Jorbs: "Removing Strikes early is a good way to address this quickly."
-2. **Removable curses** you picked up: Decay, Debt, Clumsy, or Guilty from Neow's Sacrifice. Greed from Cursed Pearl is Eternal and cannot be removed.
-   - Guilty leaves on its own after 5 combats, but Baalorlord still removed it in all 3 runs where he took it.
-3. **Defends last; keep most of them.**
-   - Baalorlord: "You're typically stuck with these for most of your run since Strikes are worse."
-   - His winning decks kept about four Defends.
-4. **Zap and Dualcast** only when the deck has better Orb tools.
-   - Keep Dualcast if you might take Archaic Tooth: Orobas's offer turns it into Quadcast.
-5. **Ascender's Bane** (A5+) is Eternal and cannot be removed.
+**The answer: yes, remove cards, but only a few.** Remove 2 to 4 cards in a run: removable curses first, then Strikes. Keep most Defends, and keep Zap and Dualcast.
 
-**Cost.** From A6, Merchant removal costs 100 Gold, then 50 more for each later removal.
+| Order | Card | When |
+|---|---|---|
+| 1 | Removable curses: Decay, Debt, Clumsy, Doubt, Injury, Regret, Guilty | At the next shop, event or relic that removes a card. Guilty leaves on its own after 5 combats, but Baalorlord still removed it in all 3 runs where he took it |
+| 2 | Strike | From your first shop. Baalorlord rates it F: "Defect's worst card. Get rid of these as soon as you can." Jorbs: "Removing Strikes early is a good way to address this quickly." |
+| 3 | Defend, rarely | Keep about four. Baalorlord: "You're typically stuck with these for most of your run since Strikes are worse." |
+| Keep | Zap and Dualcast | Remove them only once better Orb tools are in the deck. Archaic Tooth turns Dualcast into Quadcast |
+| Cannot | Ascender's Bane (A5+), Greed, Bad Luck, Folly | Eternal: no shop or relic removes them |
+
+**When to remove**
+- **Shops.** A removal is the Defect's first buy at every shop (see section 8). Removal costs 75 Gold, then 25 more each time; from A6, 100, then 50 more.
+- **Free removals.** Spend Neow's Precise Scissors and event removals on Strikes.
+
+**When to skip it**
+- **A key card or relic you cannot afford alongside it.** At A6+ the second removal costs 150 Gold and the third 200. Buy Runic Capacitor or a missing key card (Defragment, Glacier, Echo Form, Buffer, All for One) first.
+- **Big draw decks.** Baalorlord's 18 winning A10 decks ran 26 to 52 cards (median 35), and he removed few cards. Once Hologram and draw cycle the deck, a missing role costs more than an extra Strike.
+
+**How this differs from the first game**
+- **Same starting deck and base price.** The first game's Defect also started with 4 Strikes, 4 Defends, Zap and Dualcast, and removal also cost 75 Gold, then 25 more each time.
+- **A6 makes removal dearer.** Here, A6 raises removal to 100 Gold, then 50 more each time. The first game's A16 only made shops about 10% dearer.
+- **Dualcast is worth keeping.** Archaic Tooth can turn it into Quadcast. The first game had no relic that upgrades a starter card.
+- **The A5 curse.** Ascender's Bane arrives at A5 instead of the first game's A10, and it still cannot be removed.
+
++++ Why this answer: what the sources say
+- The sts2guides.com removal guide (v0.106.1) says to "Remove Strikes aggressively". metabot.gg's deck-thinning guide puts Strikes first and Defends last. Baalorlord's and Jorbs's Defect tier lists agree.
+- Only the number differs. This guide says 2 to 4 because Baalorlord's winning decks were large and he removed few cards.
++++
 
 ## Relics and Ancients
 
@@ -449,7 +464,7 @@ How to read the table
   - Otherwise upgrade, in the order from section 5.
   - Each later act opens with an Ancient that heals 80% of your missing HP (from A2). So HP saved at the last rest site matters less than an upgrade carried into the next act.
 - **Shop priorities**, in order
-  1. Remove Strikes. From A6 this costs 100 Gold, then +50 each time.
+  1. A removal: a curse if you have one, otherwise a Strike. From A6 this costs 100 Gold, then +50 each time.
   2. Runic Capacitor, if you are Frost and Focus.
   3. A missing key card: Defragment, Glacier, Echo Form, Buffer or All for One.
   4. Potions.
@@ -531,7 +546,7 @@ How to read the table
 | A3 | 25% less Gold | Fewer shop removals; gold Ancients gain value. |
 | A4 | One fewer potion slot | Spend Focus Potion and Essence of Darkness on elites, not hallways. |
 | A5 | Start with Ascender's Bane (Unplayable, Ethereal, Eternal) | One dead draw for the whole run; draw (Machine Learning, Skim) matters more. |
-| A6 | Removal costs 100 Gold, then +50 each | Remove Strikes only; keep Defends. |
+| A6 | Removal costs 100 Gold, then +50 each | Remove curses and Strikes; keep Defends. |
 | A7 | Rare and upgraded cards appear half as often | Defragment, Echo Form, All for One, Buffer and Machine Learning are all Rare: take them on sight. Ancients that grant cards or upgrades gain value. |
 | A8 | Enemies have more HP | Fights last longer, so scaling (Focus, Barrage) beats front-loaded damage from Act 2 on. |
 | A9 | Enemies deal more damage | Defect's win rate drops from 21.3% at A8 to 6.8% at A9. The cause is not shown; my reading is that Frost and Buffer must arrive sooner. |

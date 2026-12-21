@@ -42,6 +42,10 @@ function plain(s) {
       .replace(/\{\{(?:KW2|BD2|C2|KW|2)\|([^|{}]*)\|([^{}]*)\}\}/g, '$2')
       .replace(/\{\{(?:KW2|BD2|C2|KW|2)\|([^|{}]*)\}\}/g, '$1')
       .replace(/\{\{QueryLink2\|[^|{}]*\|[^|{}]*\|([^{}]*)\}\}/g, '$1')
+      // {{QueryLink|Cards|type:Attack|Attacks|2}} -> Attacks
+      .replace(/\{\{QueryLink\|[^|{}]*\|[^|{}]*\|([^|{}]*)(?:\|[^{}]*)?\}\}/g, '$1')
+      // {{P|Ambergris||2}} -> Ambergris; {{P|Name|Shown}} -> Shown
+      .replace(/\{\{P\|([^|{}]*)(?:\|([^|{}]*))?(?:\|[^{}]*)?\}\}/g, (m, name, shown) => shown || name)
       .replace(/\{\{Icon2\|([A-Z]+)\}\}/g, (m, c) => icon(c))
       .replace(/\[\[[^\]|]*\|([^\]]*)\]\]/g, '$1').replace(/\[\[([^\]]*)\]\]/g, '$1');
   } while (s !== prev);

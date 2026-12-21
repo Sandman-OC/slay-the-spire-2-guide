@@ -7,10 +7,10 @@ This is an unofficial fan guide to Slay the Spire 2. It is not made or endorsed 
 - **Mega Crit** made Slay the Spire 2. The game, its card, relic and potion art, and its names belong to Mega Crit. Buy the game on its Steam store page: https://store.steampowered.com/app/2868840/
 - **The Slay the Spire Wiki editors** (slaythespire.wiki.gg) wrote the card, relic and potion text used in the pop-ups. That text is used under the Creative Commons Attribution-ShareAlike 4.0 licence (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/ . The card, relic and potion pictures in the pop-ups are copied from the wiki and shrunk for phones. They are Mega Crit's art, and the wiki's licence does not cover them.
 - **Run-data sites**: sts2.untapped.gg, SenseOS (MadeByKeo), and the NOTE win-rate ranking by カツヲキルユー.
-- **Players whose advice this guide follows**: Baalorlord, Jorbs and vmService (tier lists and articles on sts2.untapped.gg), Japanese Export (Mobalytics Ironclad guide), the AFK Journal staff and GamesRadar+.
+- **Players whose advice this guide follows**: Baalorlord, Jorbs and vmService (tier lists and articles on sts2.untapped.gg), Japanese Export (Mobalytics Ironclad guide), Dakota Chinnick (metabot.gg deck-thinning guide), the sts2guides.com card removal guide, the AFK Journal staff and GamesRadar+.
 
 
-Every source used to write this guide, with its date. All web sources were read between 1 Nov and 20 Dec 2026.
+Every source used to write this guide, with its date. All web sources were read between 1 Nov and 21 Dec 2026.
 
 ## Official patch notes and news (Mega Crit, on Steam)
 
@@ -52,6 +52,7 @@ Every source used to write this guide, with its date. All web sources were read 
 | SenseOS, MadeByKeo, character tier list, https://senseos.gg/guides/slay-the-spire-2/character-tier-list/ | Rates read 1 Nov 2026; page updated 28 Nov 2026 | All uploaded runs to 31 Oct 2026 (before MU3), solo and co-op mixed | 2,490,977 runs (A10 sample not given) | Character win rates |
 | metabot.gg Silent page | 20 Dec 2026 | No version or date window stated | 9,216 runs | Mentioned in the Silent chapter only; not used to rank |
 | Baalorlord's run logs, https://baalorlord.tv/profile/11/runs and /profile/12/runs | 20 Dec 2026 | A10 Standard runs; branch not recorded | Ironclad 69 runs (16 May to 16 Dec 2026); Defect 22 (18 Aug to 10 Nov); Necrobinder 40 (1 Jul to 15 Dec); Regent wins on 29 Oct, 1 Dec and 18 Dec 2026 | Expert deck examples. Each set is under 100 runs, so none is used to rank |
+| Baalorlord's 5 most recent A10 Ironclad wins on the two profiles above, for example https://baalorlord.tv/runs/1797457755 | 21 Dec 2026 | Wins listed on page 1 of each profile | 5 runs | Ironclad removals: 11 cards removed (5 curses, 4 Strikes, 2 Defends); 3 to 8 Defends kept; Bash kept; decks of 31 to 63 cards |
 
 ## Expert and editorial sources
 
@@ -75,6 +76,9 @@ Every source used to write this guide, with its date. All web sources were read 
 | untapped, "Slay the Spire 2 Ascensions Guide" (UA), https://sts2.untapped.gg/guides/ascensions-list-best-strategies | Undated; after 17 Apr 2026 | Ascension advice (Foundations F2) |
 | Mobalytics, "Slay the Spire 2: Ironclad Guide" by Japanese Export, https://mobalytics.gg/slay-the-spire-2/characters/ironclad-guide | Undated; before MU3 | Ironclad quotes |
 | AFK Journal Staff, character tier list, https://afkjournal.com/guides/slay-the-spire-2-character-tier-list | 3 Oct 2026 | Character tiers; its reading of a 1 Sep 2026 Reddit thread |
+| STS2 Guides, "Card Removal Strategy: When, What & How Many Cards to Cut", https://sts2guides.com/en/guides/card-removal-guide.html | Tagged v0.106.1; updated 3 Jun 2026; no author named | Card removal per character, in each chapter's Removals section. Its Ironclad and Necrobinder Defend advice is not followed; each chapter says why |
+| Dakota Chinnick, metabot.gg, "Deck Thinning in Slay the Spire 2: Why a Smaller Deck Wins", https://metabot.gg/en/slay-the-spire-2/guides/deck-thinning-and-deck-size | Published 25 Jul 2026; updated 28 Nov 2026; no version stated | Removal order (curses, Strikes, Defends last) |
+| Slay the Spire Wiki, the first game's "The Merchant" and "Ascension" pages, https://slaythespire.wiki.gg/wiki/Merchant and https://slaythespire.wiki.gg/wiki/Ascension | Last edited 17 Dec and 14 Oct 2026 | How card removal differs from the first game (75 Gold, +25 each; A16 makes everything 10% dearer; Ascender's Bane at A10) |
 | GamesRadar+, "The best Slay The Spire 2 characters tier list", https://www.gamesradar.com/games/roguelike/slay-the-spire-character-tier-list-best/ | Last updated 23 Mar 2026 | Character tiers |
 
 ## Read but not used for main-branch conclusions

@@ -9,7 +9,7 @@
 **Cards**
 5. Act 1: take front-loaded damage and one card for groups. Act 2: take scaling and draw. Act 3: patch your plan for the bosses.
 6. Skip a card reward when no card fills a gap you have now: Block, damage, draw or scaling.
-7. Remove Strikes first. Merchant removal costs 75 Gold, then 25 more each time; from A6, 100 then 50 more.
+7. Remove removable curses first, then Strikes; keep your signature starter card. Merchant removal costs 75 Gold, then 25 more each time; from A6, 100 then 50 more.
 8. Eternal curses stay for the run: Ascender's Bane (A5) and Greed (Cursed Pearl).
 
 **Economy**
@@ -36,6 +36,7 @@
 2. Ancients: Silken Tress > Large Capsule; Archaic Tooth; Pael's Blood; Soup or Mittens; Sai/Crossbow.
 3. Vulnerable first, then Dominate/Colossus, then attacks; biggest Block first under Unmovable.
 4. Upgrade cost cuts and draw first (Unmovable, Offering, Pommel, Vicious); Bash early if Orobas may offer Tooth.
+5. Remove 2 to 4 cards: curses, then Strikes. Keep Defends and Bash. Exhaust decks stop paying for removal.
 6. One AoE by end of Act 1; Block layer (Unmovable, Mantle, Impervious) by mid-Act 2.
 7. Two Act 1 elites only with a real damage card; Rest before the Act 1 boss.
 8. Aeonglass: strip Artifact 3 first. Test Subject: no Skills in phase 1. Queen: block turn 1, kill Queen.
@@ -45,7 +46,7 @@
 ## The Silent
 
 1. Always take: Adrenaline, Footwork, Afterimage, Noxious Fumes, Leg Sweep, Acrobatics.
-2. Act 1: two damage cards and one AoE before more Block; remove Strikes first.
+2. Act 1: two damage cards and one AoE before more Block. Remove 3 to 5 cards: curses, then Strikes; Defends down to 3 after Footwork.
 3. Weak the biggest attacker every turn; Paper Krane is a top relic.
 4. Sly fires only on discards during your turn; outlets before payoffs.
 5. Poison ignores Block; Artifact, Intangible and Slippery blunt it.
@@ -62,7 +63,7 @@
 3. Plan B, Stars: first get Comet or Gamma Blast, then generators; Reflect needs 3★ most turns.
 4. Blade: take Forge cards that also Block or draw (Bulwark, Big Bang); skip pure Blade payoffs.
 5. Traps: Astral Pulse, Hidden Cache without a payoff, The Smith, Heirloom Hammer, Terraforming.
-6. Remove Strikes, then Defends; keep Falling Star; upgrade Innate Powers first.
+6. Remove 3 to 5 cards: curses, Strikes, then Defends once Block cards arrive; keep Falling Star. Upgrade Innate Powers first.
 7. Ancients: Sai or Crossbow (Tanx), Pael's Blood, Touch of Orobas in Star decks.
 8. Never burst into Slippery, Hardened Shell, Intangible or fresh Artifact.
 9. Aeonglass: strip Artifact 3, cap cards per turn, Exhaust Withers.
@@ -71,7 +72,7 @@
 ## The Necrobinder
 
 1. Osty soaks attacks only; Doom kills at the end of the enemy's turn.
-2. Remove Strikes; keep Defends; upgrade Bodyguard, then Delay.
+2. Remove 2 to 4 cards: curses, then Strikes; keep Defends, Bodyguard and Unleash. Upgrade Bodyguard, then Delay.
 3. Always take: Demesne, Enfeebling Touch, Neurosurge, Delay, Defy, Deathbringer, Putrefy.
 4. Doom plan: Countdown or Neurosurge plus Sleight of Flesh, Death's Door or Shroud.
 5. Energy plan: Demesne, Friendship, Borrowed Time into Eradicate or Reanimate.
@@ -87,7 +88,7 @@
 2. Act 1: front-loaded damage first (Ball Lightning, Cold Snap, Beam Cell, Refract), then one Block card.
 3. Dualcast a Lightning instead of playing a Strike early.
 4. Hologram in every deck; All for One once you have 4+ good 0-cost cards (keep under 10).
-5. Remove Strikes; keep Defends; Ascender's Bane stays.
+5. Remove 2 to 4 cards: curses, then Strikes; keep most Defends, Zap and Dualcast.
 6. Neow: Neow's Torment, Stone Humidifier or Booming Conch. Pael: Pael's Blood. Tanx: Crossbow, Iron Club or Sai. Darv: Runic Pyramid.
 7. Skip Rainbow, Multi-Cast, Consuming Shadow, Chaos, Sweeping Beam and Scavenge.
 9. Queen and Aeonglass: fewer, bigger cards per turn. Test Subject phase 1: few Skills.

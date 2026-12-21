@@ -5,7 +5,8 @@
 - Plan B, Stars: first get Comet or Gamma Blast, then generators; Reflect needs 3★ most turns.
 - Blade: take Forge cards that also Block or draw (Bulwark, Big Bang); skip pure Blade payoffs.
 - Traps: Astral Pulse, Hidden Cache without a payoff, The Smith, Heirloom Hammer, Terraforming.
-- Remove Strikes, then Defends; keep Falling Star; upgrade Innate Powers first.
+- Remove 3 to 5 cards: curses, then Strikes, then Defends once Block cards arrive; keep Falling Star.
+- Upgrade Innate Powers first.
 - Ancients: Sai or Crossbow (Tanx), Pael's Blood, Touch of Orobas in Star decks.
 - Never burst into Slippery, Hardened Shell, Intangible or fresh Artifact.
 - Aeonglass: strip Artifact 3, cap cards per turn, Exhaust Withers.
@@ -227,17 +228,34 @@ A generator in a deck with no payoff is a dead card.
 
 ### Removal order
 
-1. **Strike** (all four). Baalorlord rates it F: "One of your best remove targets.".
-2. **Defend**, once Pillar of Creation, Bulwark, Reflect or Manifest Authority carry your Block. Jorbs: "can quickly replace them with better Block options.".
-3. **Venerate**, once you have two better generators. Baalorlord removed it in a May 2026 A10 win (run 1779392163; pre-Major Update #2, so only an example).
-4. **Falling Star** last. Baalorlord calls it "your most impactful starting card". Keep it through Act 1. It is also what Archaic Tooth transforms.
+**The answer: yes, remove cards.** Remove 3 to 5 cards in a run: removable curses first, then all four Strikes, then Defends once better Block cards arrive. Keep Falling Star.
 
-**Curses.**
+| Order | Card | When |
+|---|---|---|
+| 1 | Removable curses: Injury, Regret, Debt, Decay, Doubt, Clumsy, Guilty | At the next shop, event or relic that removes a card |
+| 2 | **Strike** (all four) | From your first shop. Baalorlord rates it F: "One of your best remove targets." |
+| 3 | **Defend** | Once Pillar of Creation, Bulwark, Reflect or Manifest Authority carry your Block. Jorbs: you "can quickly replace them with better Block options." |
+| 4 | **Venerate** | Once you have two better Star generators. Baalorlord removed it in a May 2026 A10 win (run 1779392163; pre-Major Update #2, so only an example). |
+| Keep | **Falling Star** | Baalorlord calls it "your most impactful starting card". Archaic Tooth turns it into Meteor Shower. |
+| Cannot | Ascender's Bane (A5+), Greed, Bad Luck, Folly | Eternal: no shop or relic removes them. In combat, Tyranny can Exhaust a curse; Baalorlord: it "lets you get rid of particularly troublesome curses". |
 
-- **Ascender's Bane (A5+)** is Unplayable, Ethereal and Eternal. All three of Baalorlord's late-2026 A10 Regent wins still had it at the end. It cannot be removed: the Merchant removes only non-Eternal cards.
-- In combat, Tyranny can Exhaust it; Baalorlord on Tyranny: "lets you get rid of particularly troublesome curses".
+**When to remove**
+- **Shops.** A removal is the Regent's first buy at every shop (see section 8). Removal costs 75 Gold, then 25 more each time; from A6, 100, then 50 more.
+- **Free removals.** Spend Neow's Precise Scissors and event removals on Strikes.
 
-**Removal cost.** At A6+ the Merchant's first removal costs 100 Gold, and each later one costs 50 more (75 and +25 below A6).
+**When to skip it**
+- **Before your Block cards arrive.** The Regent's starting deck leans to damage, and "Block on Regent is hard to come by" (Baalorlord). Keep Defends until Pillar of Creation, Bulwark or Reflect replace them.
+- **A key card or relic you cannot afford alongside it.** At A6+ the second removal costs 150 Gold and the third 200.
+- **Nutritious Soup.** It makes Strikes Eternal; this guide avoids it for the Regent.
+
+**How this differs from the first game**
+- **The Regent is new.** The first game has no Regent, so there is no old habit to unlearn.
+- **What changed for every character.** Removal starts at 75 Gold and rises 25 each time, as in the first game, but A6 here raises it to 100, then 50 more. Ascender's Bane arrives at A5 instead of A10. Archaic Tooth upgrades your starter card, which is why Falling Star stays.
+
++++ Why this answer: what the sources say
+- The sts2guides.com removal guide (v0.106.1) and metabot.gg's deck-thinning guide both put Strikes first, and so do Baalorlord's and Jorbs's tier lists. Only the Defend timing differs.
+- This guide keeps Defends until better Block arrives because both experts say the Regent is short of Block early.
++++
 
 ## Relics and Ancients
 
@@ -373,7 +391,7 @@ Neow offers one relic from a Curse pool (each has a downside) plus relics from a
   - Otherwise upgrade in the order of section 5.
   - Stone Humidifier (+5 Max HP per Rest) tilts close calls toward Rest.
 - **Shop priorities**, in order
-  1. A Strike removal (100 Gold at A6+, then +50 each).
+  1. A removal: a curse if you have one, otherwise a Strike (100 Gold at A6+, then +50 each).
   2. Orange Dough, Regalite, Fencing Manual, Lunar Pastry or Mini Regent if you fit the archetype.
   3. Big Bang, Arsenal, Bombardment, Pillar of Creation if stocked.
   4. Jackpot, Master of Strategy, Fisticuffs.

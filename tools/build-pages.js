@@ -101,10 +101,19 @@ function render(md, page) {
       out.push(html);
       continue;
     }
+    if ((m = l.match(/^\+\+\+ (.+)$/))) {
+      // folded note: "+++ Summary" ... "+++"
+      const inner = [];
+      i++;
+      while (i < lines.length && !/^\+\+\+\s*$/.test(lines[i])) inner.push(lines[i++]);
+      i++;
+      out.push(`<details class="fold"><summary>${inline(m[1].trim())}</summary>${render(inner.join('\n'), { ...page, numbered: false }).html}</details>`);
+      continue;
+    }
     if (/^```/.test(l)) { i++; while (i < lines.length && !/^```/.test(lines[i])) i++; i++; continue; }
     // paragraph
     const para = [];
-    while (i < lines.length && lines[i].trim() && !/^(#{2,4} |\s*\||\s*([-*]|\d+\.)\s+|```)/.test(lines[i])) para.push(lines[i++].trim());
+    while (i < lines.length && lines[i].trim() && !/^(#{2,4} |\s*\||\s*([-*]|\d+\.)\s+|```|\+\+\+)/.test(lines[i])) para.push(lines[i++].trim());
     out.push('<p>' + inline(para.join(' ')) + '</p>');
   }
   closeGlance();

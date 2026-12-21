@@ -3,6 +3,7 @@
 - Always take: Offering, Dominate, Unmovable, Battle Trance, Uppercut, Pommel Strike.
 - Ancients: Silken Tress > Large Capsule; Archaic Tooth; Pael's Blood; Soup or Mittens; Sai/Crossbow.
 - Vulnerable first, then Dominate/Colossus, then attacks; biggest Block first under Unmovable.
+- Remove 2 to 4 cards: curses, then Strikes. Keep Defends and Bash.
 - Upgrade cost cuts and draw first (Unmovable, Offering, Pommel, Vicious); Bash early if Orobas may offer Tooth.
 - One AoE by end of Act 1; Block layer (Unmovable, Mantle, Impervious) by mid-Act 2.
 - Two Act 1 elites only with a real damage card; Rest before the Act 1 boss.
@@ -253,7 +254,37 @@ These come from the shop's 2 colorless slots, Lead Paperweight and events.
 
 ### Removals
 
-**Beginner rule.** Remove removable curses first, such as Injury from Hefty Tablet. Greed from Cursed Pearl is Eternal and cannot be removed. Then remove Strikes, then Defends. Never pay to remove a card an exhaust deck will burn anyway.
+**The answer: yes, remove cards, but only a few.** Remove 2 to 4 cards in a run: removable curses first, then Strikes. Keep your Defends and Bash. Stop paying for removal once an exhaust deck can burn your starters in combat.
+
+| Order | Card | When |
+|---|---|---|
+| 1 | Removable curses: Injury, Regret, Debt, Decay, Doubt, Clumsy, Spore Mind, Guilty | At the next shop, event or relic that removes a card |
+| 2 | Strike (up to 3 of the 5) | From your first shop, once you own one better attack, such as Pommel Strike, Uppercut or an AoE card |
+| 3 | Defend, rarely | Only after Unmovable, Crimson Mantle or Feel No Pain carry your Block |
+| Keep | Bash | Archaic Tooth turns it into **Break** (20(30) damage, 5(7) Vulnerable) |
+| Cannot | Ascender's Bane (A5+), Greed, Bad Luck, Folly | Eternal: no shop or relic removes them |
+
+**When to remove**
+- **Shops.** Buy the first removal at a shop when it holds no must-take Rare (Offering, Dominate, Unmovable) and no make-or-break relic you can afford. Removal costs 75 Gold, then 25 more each time; from A6, 100, then 50 more.
+- **Free removals.** Spend Precise Scissors (Neow) and event removals on Strikes. Precarious Shears still costs 16 HP, so skip it, as the Neow table says.
+
+**When to skip it**
+- **Exhaust decks.** Once you own Burning Pact, True Grit or Second Wind plus Feel No Pain or Dark Embrace, Strikes and Defends are fuel. Spend gold on cards, relics and potions.
+- **Strike decks.** Keep Strikes when Nutritious Soup (Strikes cost 0, but become Eternal), Strike Dummy or Soldier's Stew is in the run.
+- **Expensive removals.** At A6+ the second removal costs 150 Gold and the third 200. Buy them only when the shop has nothing else your deck needs.
+- **Act 1, before your first attack card.** A Strike is still one of your few damage cards.
+
+**How this differs from the first game**
+- **Same starting deck and base price.** The first game's Ironclad also started with 5 Strikes, 4 Defends and Bash, and removal also cost 75 Gold, then 25 more each time.
+- **A6 makes removal dearer.** Here, A6 raises removal to 100 Gold, then 50 more each time. The first game's A16 only made shops about 10% dearer.
+- **Bash is worth keeping.** Archaic Tooth upgrades your starter card, so Bash can become Break. The first game had no relic that upgrades a starter card.
+- **The A5 curse.** Ascender's Bane arrives at A5 instead of the first game's A10, and it still cannot be removed.
+
++++ Why this answer: sources disagree on Defends
+- **What disagrees.** The sts2guides.com removal guide (v0.106.1) says Ironclad should remove Defends after Act 1, and Defends before Strikes with Strength relics. metabot.gg's deck-thinning guide puts Strikes before Defends for every character, and cuts Defends "last and only when your survivability is already covered".
+- **Why this guide picks Strikes and keeps Defends.** Baalorlord's 5 most recent A10 Ironclad wins (run logs read 21 Dec 2026) removed only 11 cards in total: 5 curses, 4 Strikes and 2 Defends. Each deck kept 3 to 8 Defends and kept Bash. His winning decks ran 31 to 63 cards, so a thin deck is not what wins Ironclad runs.
+- **Why few removals.** Ironclad exhausts its starters in combat, and five runs is a small sample, so this guide gives a range (2 to 4) rather than a fixed count.
++++
 
 ## Relics and Ancients
 

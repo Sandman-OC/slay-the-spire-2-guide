@@ -1,7 +1,8 @@
 ## At a glance
 
 - Always take: Adrenaline, Footwork, Afterimage, Noxious Fumes, Leg Sweep, Acrobatics.
-- Act 1: two damage cards and one AoE before more Block; remove Strikes first.
+- Act 1: two damage cards and one AoE before more Block.
+- Remove 3 to 5 cards: curses, then Strikes; Defends down to 3 after Footwork.
 - Weak the biggest attacker every turn; Paper Krane is a top relic.
 - Sly fires only on discards during your turn; outlets before payoffs.
 - Poison ignores Block; Artifact, Intangible and Slippery blunt it.
@@ -223,12 +224,34 @@ Beginner rule: upgrade the cards whose upgrade changes what they do, then the sc
 
 ### Removal order
 
-| Order | Card |
-|---|---|
-| 1–3 | Strikes, as soon as you have replacement damage |
-| 4–5 | Remaining Strikes or curses (Greed, Injury, A5 curse) |
-| Later | Defends, only after Footwork or Fasten is in your deck and only down to 3 |
-| Keep | Neutralize and Survivor |
+**The answer: yes, remove cards; the Silent wants it most.** It starts with 12 cards, the biggest starting deck in the game. Remove 3 to 5 cards in a run: removable curses first, then Strikes. Cut Defends only late, and keep Neutralize and Survivor.
+
+| Order | Card | When |
+|---|---|---|
+| 1 | Removable curses: Injury, Regret, Debt, Decay, Doubt, Clumsy, Guilty | At the next shop, event or relic that removes a card |
+| 2 | Strike (aim for all 5 over the run) | From your first shop, once you own two damage cards and one AoE card |
+| 3 | Defend, down to 3 | Only after Footwork or Afterimage carries your Block. Keep them all with Fasten, which adds Block to Defends |
+| Keep | Neutralize and Survivor | Neutralize is your cheapest Weak; Survivor is Block plus a discard for Sly |
+| Cannot | Ascender's Bane (A5+), Greed, Bad Luck, Folly | Eternal: no shop or relic removes them |
+
+**When to remove**
+- **Shops.** A removal is the Silent's first buy at every shop: a curse if you have one, otherwise a Strike. Removal costs 75 Gold, then 25 more each time; from A6, 100, then 50 more.
+- **Free removals.** Spend Neow's Precise Scissors and event removals on Strikes.
+
+**When to skip it**
+- **Act 1, before your damage cards.** A Strike is still damage until two better attacks and an AoE card replace it.
+- **A must-take card you cannot afford alongside it.** At A6+ the second removal costs 150 Gold and the third 200. Buy Adrenaline, Footwork or Afterimage first when you cannot afford both.
+- **Nutritious Soup.** It makes Strikes Eternal, so take it only if you have stopped removing Strikes.
+
+**How this differs from the first game**
+- **Same starting deck and base price.** The first game's Silent also started with 5 Strikes, 5 Defends, Neutralize and Survivor, and removal also cost 75 Gold, then 25 more each time.
+- **A6 makes removal dearer.** Here, A6 raises removal to 100 Gold, then 50 more each time. The first game's A16 only made shops about 10% dearer.
+- **The A5 curse.** Ascender's Bane arrives at A5 instead of the first game's A10, and it still cannot be removed.
+
++++ Why this answer: sources disagree on how many Strikes
+- **What disagrees.** The sts2guides.com removal guide (v0.106.1) says to remove all 5 Silent Strikes "ASAP". metabot.gg's deck-thinning guide says "You rarely need to remove every single one."
+- **Why this guide says all 5 over the run, not at once.** The Silent's 12-card start is the biggest in the game, and Jorbs notes it "is heavily weighted toward defense already", so Strikes are its worst cards. But Act 1 needs damage, so each Strike goes once a better attack has replaced it.
++++
 
 ## Relics and Ancients
 
@@ -321,7 +344,7 @@ Beginner rule: rest below 50% HP before an elite or boss; otherwise upgrade. Exp
 | Potions | 48–53 / 71–79 / 95–105 Gold |
 | Relics: Common / Uncommon / Rare / Shop | 149–201 / 191–259 / 234–316 / 170–230 Gold |
 
-Shop order: (1) remove a Strike; (2) a must-take card (Adrenaline, Footwork, Afterimage, Noxious Fumes, Leg Sweep); (3) a make-or-break relic for your archetype or Membership Card (50% off) early in a run; (4) potions with spare gold.
+Shop order: (1) a removal: a curse if you have one, otherwise a Strike; (2) a must-take card (Adrenaline, Footwork, Afterimage, Noxious Fumes, Leg Sweep); (3) a make-or-break relic for your archetype or Membership Card (50% off) early in a run; (4) potions with spare gold.
 
 **Gold targets**: arrive at each Act 2 and Act 3 shop with about 175–250 Gold at A6+, enough for one removal (100–150) plus one Uncommon card. A3 cuts enemy and chest gold by 25%, so skip low-value purchases in Act 1 to keep this reserve. Metabot.gg (no version stated) shows winning Silent runs holding 555 Gold at floor 45 against 173 for runs that died; that difference is probably a result of winning, not a cause.
 

@@ -233,9 +233,23 @@ Price modifiers: Membership Card halves Merchant prices; The Courier restocks bo
 - Ambergris heals 50% of max HP; used in combat it also gives you an extra turn.
 - In co-op you can use almost any potion on another player.
 
+### Should you remove cards?
+
+Yes, for every character, but only a few. Remove removable curses first, then Strikes, and keep each character's signature starter card. Each chapter's section 5 gives the full answer.
+
+| Character | Removals in a run | Remove | Keep |
+|---|---|---|---|
+| Ironclad | 2 to 4 | Curses, then up to 3 Strikes | Defends and Bash; exhaust decks stop paying |
+| Silent | 3 to 5 | Curses, then all 5 Strikes over the run; Defends down to 3 late | Neutralize and Survivor |
+| Regent | 3 to 5 | Curses, Strikes, then Defends once Block cards arrive; Venerate late | Falling Star |
+| Necrobinder | 2 to 4 | Curses, then Strikes | Defends, Bodyguard and Unleash |
+| Defect | 2 to 4 | Curses, then Strikes | About four Defends, Zap and Dualcast |
+
+**Compared with the first game.** The starting decks of the Ironclad, Silent and Defect are the same, and removal starts at the same 75 Gold, rising 25 each time. Three things changed: A6 raises removal to 100 Gold, then 50 more each time; Ascender's Bane arrives at A5 instead of A10; and Archaic Tooth upgrades a starter card, so the signature starter is worth keeping.
+
 ### Economy decision rules
 
-**Beginner rule.** Buy the first removal at every Merchant you visit until about A6.
+**Beginner rule.** Buy one removal at most Merchant visits: a curse if you have one, otherwise a Strike. Skip it when the shop has a must-take card or relic you cannot afford alongside it; each chapter's section 5 lists its other reasons to skip.
 
 **Expert nuance**
 - From A6, the second removal costs 150 and the third 200. Compare that with a relic or a key card in the same shop.
